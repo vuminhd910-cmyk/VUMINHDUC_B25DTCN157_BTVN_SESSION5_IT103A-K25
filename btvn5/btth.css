@@ -1,0 +1,20 @@
+ .headed{
+    text-align: center;
+    background-color: blue;
+    color: white;
+}
+
+.body{
+    color: red;
+}
+
+.footed{
+    text-align: center;
+    background-color: blue;
+    color: white;
+}
+
+.button:hover{
+    color: aquamarine;
+    cursor: pointer;
+}

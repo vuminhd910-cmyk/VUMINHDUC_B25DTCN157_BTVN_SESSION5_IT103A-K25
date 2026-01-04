@@ -1,0 +1,29 @@
+body {
+    background-color: #f4f4f9; 
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left; 
+}
+.section {
+    margin-bottom: 40px;
+}
+.title {
+    color: #1e90ff; 
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-transform: none;
+}
+.content, .contact-info p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+strong {
+    font-weight: bold;
+}
